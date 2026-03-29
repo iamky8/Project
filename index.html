@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prize-portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <main class="screen">
+    <div class="ui">
+      <header class="toolbar">
+        <div class="circle-btn" aria-label="Menu">
+          <img src="./assets/frame39-icon-menu.svg" alt="" />
+        </div>
+
+        <div class="coin-pill" aria-label="Баланс монет">
+          <img class="coin" src="./assets/frame39-icon-coin.svg" alt="" />
+          <span>1390 монеток</span>
+          <img class="arrow" src="./assets/frame39-icon-arrow.svg" alt="" />
+        </div>
+
+        <div class="circle-btn" aria-label="Close">
+          <img src="./assets/frame39-icon-close.svg" alt="" />
+        </div>
+      </header>
+
+      <section class="hero-card">
+        <h1 class="title">Раскладушка</h1>
+        <p class="subcopy">Играйте и зарабатывайте</p>
+        <button class="chip-btn">
+          <img class="leading" src="./assets/frame39-icon-play.svg" alt="" />
+          <span>Играть</span>
+        </button>
+      </section>
+      <img class="hero-dragon" src="./assets/dragon-gaming.png" alt="" />
+
+      <section class="small-card light">
+        <h2 class="card-title light">Бейте<br />пиньяту</h2>
+        <button class="chip-btn">
+          <img class="leading" src="./assets/frame39-icon-flash.svg" alt="" />
+          <span>Разбить</span>
+        </button>
+      </section>
+
+      <section class="small-card dark">
+        <h2 class="card-title dark">Монетки<br />за задания</h2>
+        <button class="chip-btn">
+          <span>К заданиям</span>
+          <img class="trailing" src="./assets/frame39-icon-arrow-secondary.svg" alt="" />
+        </button>
+      </section>
+
+      <section class="lottery">
+        <canvas class="lottery-neon" aria-hidden="true"></canvas>
+        <div class="lottery-fireflies" aria-hidden="true">
+          <span class="firefly"></span>
+          <span class="firefly"></span>
+          <span class="firefly"></span>
+          <span class="firefly"></span>
+          <span class="firefly"></span>
+          <span class="firefly"></span>
+          <span class="firefly"></span>
+          <span class="firefly"></span>
+        </div>
+        <div class="lottery-carousel" aria-hidden="true">
+          <div class="lottery-carousel-track">
+            <div class="lottery-carousel-group">
+              <img src="./assets/p01.png" alt="" />
+              <img src="./assets/p02.png" alt="" />
+              <img src="./assets/p03.png" alt="" />
+              <img src="./assets/p04.png" alt="" />
+              <img src="./assets/p05.png" alt="" />
+              <img src="./assets/p06.png" alt="" />
+              <img src="./assets/p07.png" alt="" />
+              <img src="./assets/p08.png" alt="" />
+            </div>
+            <div class="lottery-carousel-group">
+              <img src="./assets/p01.png" alt="" />
+              <img src="./assets/p02.png" alt="" />
+              <img src="./assets/p03.png" alt="" />
+              <img src="./assets/p04.png" alt="" />
+              <img src="./assets/p05.png" alt="" />
+              <img src="./assets/p06.png" alt="" />
+              <img src="./assets/p07.png" alt="" />
+              <img src="./assets/p08.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="lottery-content">
+          <h2 class="lottery-title">Идёт розыгрыш</h2>
+          <p class="lottery-copy">Вкладывайте монетки
+            и выигрывайте призы</p>
+          <button class="cta">
+            <span>К розыгрышам</span>
+            <img src="./assets/frame39-icon-arrow-secondary.svg" alt="" />
+          </button>
+        </div>
+      </section>
+
+      <nav class="bottom-nav" aria-label="Навигация">
+        <button type="button" class="nav-lottery">
+          <img src="./assets/lottery.png" alt="" />
+          <span>Розыгрыши</span>
+        </button>
+        <button type="button" class="nav-games">
+          <img src="./assets/games.png" alt="" />
+          <span>Игры</span>
+        </button>
+        <button type="button" class="nav-tasks">
+          <img src="./assets/tasks.png" alt="" />
+          <span>Задания</span>
+        </button>
+        <button type="button" class="nav-promos">
+          <img src="./assets/promo.png" alt="" />
+          <span>Промокоды</span>
+        </button>
+      </nav>
+    </div>
+  </main>
+  <script src="./js/lottery-neon.js"></script>
+</body>
+
+</html>
